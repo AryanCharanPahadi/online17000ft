@@ -1,0 +1,2 @@
+/Users/vedvikatechnologies/StudioProjects/online17000ft/android/app/.cxx/Debug/5q5ve304/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/vedvikatechnologies/StudioProjects/online17000ft/android/app/.cxx/Debug/5q5ve304/armeabi-v7a/CMakeFiles/rebuild_cache.dir

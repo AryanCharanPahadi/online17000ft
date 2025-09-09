@@ -1,0 +1,2 @@
+/Users/vedvikatechnologies/StudioProjects/online17000ft/android/app/.cxx/Debug/5q5ve304/x86/CMakeFiles/edit_cache.dir
+/Users/vedvikatechnologies/StudioProjects/online17000ft/android/app/.cxx/Debug/5q5ve304/x86/CMakeFiles/rebuild_cache.dir
